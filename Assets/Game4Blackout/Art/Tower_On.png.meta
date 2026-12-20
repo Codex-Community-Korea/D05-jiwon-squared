@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 601a7cd42bbafbf4e897acc0cc5cc338
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3946644666697626294
+    second: Tower_On_0
+  - first:
+      213: 9113357838403724299
+    second: Tower_On_1
+  - first:
+      213: -1764398292797361940
+    second: Tower_On_2
+  - first:
+      213: -1502478498435199733
+    second: Tower_On_3
+  - first:
+      213: -3898665493268243406
+    second: Tower_On_4
+  - first:
+      213: -7158039938553809632
+    second: Tower_On_5
+  - first:
+      213: 4900590752041460791
+    second: Tower_On_6
+  - first:
+      213: -8463034378826153362
+    second: Tower_On_7
+  - first:
+      213: -8093731463889564941
+    second: Tower_On_8
+  - first:
+      213: -175635879744085194
+    second: Tower_On_9
+  - first:
+      213: 3316853675951123838
+    second: Tower_On_10
+  - first:
+      213: -362054295146088117
+    second: Tower_On_11
+  - first:
+      213: -3417124515202303238
+    second: Tower_On_12
+  - first:
+      213: 7192839864034062036
+    second: Tower_On_13
+  - first:
+      213: -7460417592856395803
+    second: Tower_On_14
+  - first:
+      213: -8777693455454825383
+    second: Tower_On_15
+  - first:
+      213: -6474167173431942027
+    second: Tower_On_16
+  - first:
+      213: 3544264380454151073
+    second: Tower_On_17
+  - first:
+      213: -1313064365252257033
+    second: Tower_On_18
+  - first:
+      213: -653366051622593432
+    second: Tower_On_19
+  - first:
+      213: 6099034747958560961
+    second: Tower_On_20
+  - first:
+      213: 6932589063975595519
+    second: Tower_On_21
+  - first:
+      213: -7476880303890209791
+    second: Tower_On_22
+  - first:
+      213: -8618023760855941258
+    second: Tower_On_23
+  - first:
+      213: -7960583139735130082
+    second: Tower_On_24
+  - first:
+      213: -9200969155613903480
+    second: Tower_On_25
+  - first:
+      213: -2688058360765871672
+    second: Tower_On_26
+  - first:
+      213: -318321558051236705
+    second: Tower_On_27
+  - first:
+      213: -3532210680514416998
+    second: Tower_On_28
+  - first:
+      213: 3627194296135205478
+    second: Tower_On_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tower_On_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 503
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d4ccaf593ba39c0800000000000000
+      internalID: -3946644666697626294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 257
+        width: 37
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04631d5ba6297e70800000000000000
+      internalID: 9113357838403724299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_2
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 257
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0f183d9199387e0800000000000000
+      internalID: -1764398292797361940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_3
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 239
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d8b1224cf162be0800000000000000
+      internalID: -1502478498435199733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_4
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 189
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c5cafc36825e9c0800000000000000
+      internalID: -3898665493268243406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_5
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 183
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025f07ec99889ac90800000000000000
+      internalID: -7158039938553809632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_6
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 187
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734eef41355620440800000000000000
+      internalID: 4900590752041460791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_7
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 179
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62062052134d8a80800000000000000
+      internalID: -8463034378826153362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_8
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 158
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fac573bd1a4daf80800000000000000
+      internalID: -8093731463889564941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_9
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 155
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6336a021914009df0800000000000000
+      internalID: -175635879744085194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_10
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 93
+        width: 35
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7de30748d4d70e20800000000000000
+      internalID: 3316853675951123838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_11
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 167
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49b96c6989b9faf0800000000000000
+      internalID: -362054295146088117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_12
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 125
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa761eab5fe390d0800000000000000
+      internalID: -3417124515202303238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_13
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 113
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dee40e3fb912d360800000000000000
+      internalID: 7192839864034062036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_14
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 135
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef38bde9b5477890800000000000000
+      internalID: -7460417592856395803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_15
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 111
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9541858fe4e5f2680800000000000000
+      internalID: -8777693455454825383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_16
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 103
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5742813e1432726a0800000000000000
+      internalID: -6474167173431942027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_17
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 95
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a32a0bfca1cf2130800000000000000
+      internalID: 3544264380454151073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_18
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 95
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa5aedaaee07cde0800000000000000
+      internalID: -1313064365252257033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_19
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 47
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c5cb8a907cee6f0800000000000000
+      internalID: -653366051622593432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_20
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 49
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c885d80acf14a450800000000000000
+      internalID: 6099034747958560961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_21
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 15
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffde504f501853060800000000000000
+      internalID: 6932589063975595519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_22
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 13
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10462825af8cc3890800000000000000
+      internalID: -7476880303890209791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_23
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 17
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f3e4cbc01a66880800000000000000
+      internalID: -8618023760855941258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_24
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 23
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10bf17bfc3568190800000000000000
+      internalID: -7960583139735130082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_25
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 19
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885be424d479f4080800000000000000
+      internalID: -9200969155613903480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9080fa92912bad0800000000000000
+      internalID: -2688058360765871672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_27
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94d100ca38159bf0800000000000000
+      internalID: -318321558051236705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_28
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 3
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ee81cb9111bfec0800000000000000
+      internalID: -3532210680514416998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tower_On_29
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6624670aef1665230800000000000000
+      internalID: 3627194296135205478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tower_On_0: -3946644666697626294
+      Tower_On_1: 9113357838403724299
+      Tower_On_10: 3316853675951123838
+      Tower_On_11: -362054295146088117
+      Tower_On_12: -3417124515202303238
+      Tower_On_13: 7192839864034062036
+      Tower_On_14: -7460417592856395803
+      Tower_On_15: -8777693455454825383
+      Tower_On_16: -6474167173431942027
+      Tower_On_17: 3544264380454151073
+      Tower_On_18: -1313064365252257033
+      Tower_On_19: -653366051622593432
+      Tower_On_2: -1764398292797361940
+      Tower_On_20: 6099034747958560961
+      Tower_On_21: 6932589063975595519
+      Tower_On_22: -7476880303890209791
+      Tower_On_23: -8618023760855941258
+      Tower_On_24: -7960583139735130082
+      Tower_On_25: -9200969155613903480
+      Tower_On_26: -2688058360765871672
+      Tower_On_27: -318321558051236705
+      Tower_On_28: -3532210680514416998
+      Tower_On_29: 3627194296135205478
+      Tower_On_3: -1502478498435199733
+      Tower_On_4: -3898665493268243406
+      Tower_On_5: -7158039938553809632
+      Tower_On_6: 4900590752041460791
+      Tower_On_7: -8463034378826153362
+      Tower_On_8: -8093731463889564941
+      Tower_On_9: -175635879744085194
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

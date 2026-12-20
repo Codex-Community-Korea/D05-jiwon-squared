@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a73862a4a7a411eac19a23e4618900c, type: 3}
+  m_Name: EgoStoryArt
+  m_EditorClassIdentifier: Assembly-CSharp::EgoStoryArt
+  ego: {fileID: 2800000, guid: e08b8d0ea3588f04fa53e1e15bb85f38, type: 3}
+  resistance: {fileID: 2800000, guid: 758760943aa655942a79f5f10274fb6b, type: 3}
+  metal: {fileID: 2800000, guid: cd101f8281f943eea0810dc77167c1d1, type: 3}
+  restoredCity: {fileID: 2800000, guid: e9a332a17768cb54ba778c2ef817962b, type: 3}
+  korean: {fileID: 11400000, guid: 916891f99dd425a4a8682c72d4923d1a, type: 2}
+  villains:
+  - {fileID: 2800000, guid: 33ecc78dc832440a8f32389cd17e6d33, type: 3}
+  - {fileID: 2800000, guid: da53e994d4ac4df0989a46cdebb6fdfb, type: 3}
+  - {fileID: 2800000, guid: 02974b1d83c641d88079a2e0f7b6aae2, type: 3}
+  - {fileID: 2800000, guid: b37edfbad543495e842da062b97e7269, type: 3}
+  cityBackgrounds:
+  - {fileID: 2800000, guid: 0e78ab6019e441bbbccef4b967a159f1, type: 3}
+  - {fileID: 2800000, guid: b123dc00cb364bc09ea2af3bf19fb7dd, type: 3}
+  - {fileID: 2800000, guid: 23a4639dde5f4bf1af7317ba4853631e, type: 3}
+  - {fileID: 2800000, guid: f6e27db30f944425b00b5013e6316a86, type: 3}
+  ruinedCityAtlas: {fileID: 2800000, guid: f22f5d76b7d5413a975dee379c490bdd, type: 3}
