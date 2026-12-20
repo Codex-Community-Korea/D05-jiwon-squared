@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: bb879cace753d8c4f9893fbadc0fa20c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3597279703624512825
+    second: Shelter_On_0
+  - first:
+      213: 1655665152507191516
+    second: Shelter_On_1
+  - first:
+      213: -5013605995138939111
+    second: Shelter_On_2
+  - first:
+      213: -7011376776324953689
+    second: Shelter_On_3
+  - first:
+      213: -2933662362973778514
+    second: Shelter_On_4
+  - first:
+      213: -4558794146156859549
+    second: Shelter_On_5
+  - first:
+      213: 2632761294731634237
+    second: Shelter_On_6
+  - first:
+      213: 6267826172254372481
+    second: Shelter_On_7
+  - first:
+      213: -9153042033803965542
+    second: Shelter_On_8
+  - first:
+      213: -5697719625080231763
+    second: Shelter_On_9
+  - first:
+      213: 7499231490053250269
+    second: Shelter_On_10
+  - first:
+      213: 4167489320546024558
+    second: Shelter_On_11
+  - first:
+      213: -2136495536175857099
+    second: Shelter_On_12
+  - first:
+      213: -800668173362225370
+    second: Shelter_On_13
+  - first:
+      213: -1172001246029118628
+    second: Shelter_On_14
+  - first:
+      213: -5645982013436110839
+    second: Shelter_On_15
+  - first:
+      213: 4087437337434072229
+    second: Shelter_On_16
+  - first:
+      213: -9069306519480001655
+    second: Shelter_On_17
+  - first:
+      213: 4921225855324417847
+    second: Shelter_On_18
+  - first:
+      213: -7404082081476694329
+    second: Shelter_On_19
+  - first:
+      213: -1831908281174748964
+    second: Shelter_On_20
+  - first:
+      213: -4987240591853346068
+    second: Shelter_On_21
+  - first:
+      213: 1352087828234774679
+    second: Shelter_On_22
+  - first:
+      213: 55045342857821481
+    second: Shelter_On_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shelter_On_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 310
+        width: 173
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca0db33b25e31ec0800000000000000
+      internalID: -3597279703624512825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_1
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 407
+        width: 71
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd02f222faa1af610800000000000000
+      internalID: 1655665152507191516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_2
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 462
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91789ff19e71c6ab0800000000000000
+      internalID: -5013605995138939111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_3
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 456
+        width: 55
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a94ab448f592be90800000000000000
+      internalID: -7011376776324953689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_4
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 479
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eadc304cf998947d0800000000000000
+      internalID: -2933662362973778514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_5
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 463
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fa03aa0e8ebb0c0800000000000000
+      internalID: -4558794146156859549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_6
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 431
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3660e6d272798420800000000000000
+      internalID: 2632761294731634237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_7
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 413
+        width: 69
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1824e1ff1bacbf650800000000000000
+      internalID: 6267826172254372481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_8
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 431
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b45e0e3ccd9f080800000000000000
+      internalID: -9153042033803965542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_9
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 453
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da822555032ade0b0800000000000000
+      internalID: -5697719625080231763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_10
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 406
+        width: 77
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc1c0dbe4f921860800000000000000
+      internalID: 7499231490053250269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_11
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 423
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c316ce475e5d930800000000000000
+      internalID: 4167489320546024558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_12
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 287
+        width: 74
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532c70621a4a952e0800000000000000
+      internalID: -2136495536175857099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_13
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 433
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f98c7d98473e4f0800000000000000
+      internalID: -800668173362225370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_14
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 393
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c538e1683173cbfe0800000000000000
+      internalID: -1172001246029118628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_15
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 415
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90855e0c54175a1b0800000000000000
+      internalID: -5645982013436110839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_16
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 399
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a42d6b2a9e79b830800000000000000
+      internalID: 4087437337434072229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 412
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b924395c9532280800000000000000
+      internalID: -9069306519480001655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_18
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 397
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f641677d4bb4440800000000000000
+      internalID: 4921225855324417847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_19
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 369
+        width: 15
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce2fbd439a6f3990800000000000000
+      internalID: -7404082081476694329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_20
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 385
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd09b77cf11c396e0800000000000000
+      internalID: -1831908281174748964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_21
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 381
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce22c21fa13c9cab0800000000000000
+      internalID: -4987240591853346068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798201357b493c210800000000000000
+      internalID: 1352087828234774679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shelter_On_23
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 0
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d749b927f83c000800000000000000
+      internalID: 55045342857821481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shelter_On_0: -3597279703624512825
+      Shelter_On_1: 1655665152507191516
+      Shelter_On_10: 7499231490053250269
+      Shelter_On_11: 4167489320546024558
+      Shelter_On_12: -2136495536175857099
+      Shelter_On_13: -800668173362225370
+      Shelter_On_14: -1172001246029118628
+      Shelter_On_15: -5645982013436110839
+      Shelter_On_16: 4087437337434072229
+      Shelter_On_17: -9069306519480001655
+      Shelter_On_18: 4921225855324417847
+      Shelter_On_19: -7404082081476694329
+      Shelter_On_2: -5013605995138939111
+      Shelter_On_20: -1831908281174748964
+      Shelter_On_21: -4987240591853346068
+      Shelter_On_22: 1352087828234774679
+      Shelter_On_23: 55045342857821481
+      Shelter_On_3: -7011376776324953689
+      Shelter_On_4: -2933662362973778514
+      Shelter_On_5: -4558794146156859549
+      Shelter_On_6: 2632761294731634237
+      Shelter_On_7: 6267826172254372481
+      Shelter_On_8: -9153042033803965542
+      Shelter_On_9: -5697719625080231763
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
